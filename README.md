@@ -2,19 +2,13 @@ The script is used for fetching next TZ and it runs once per hour, exactly at 5 
 
 Instructions:
 1. open command prompt:
+   - create a virtual environment: 
+      - python -m venv terror
+   - activate the virtual environment: 
+      - terror\Scripts\activate
 
-   2. create a virtual environment: 
+2. install the python packages:
+   - pip install -r requirements.txt
 
-      3. python -m venv terror
-
-   4. activate the virtual environment: 
-
-      5. terror\Scripts\activate
-
-5. install the python packages:
-
-   6. pip install -r requirements.txt
-
-7. run the program:
-
-   8. python find_terror.py
+3. run the program:
+   - python find_terror.py
